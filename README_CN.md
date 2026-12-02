@@ -34,6 +34,8 @@
 
 - [FinderSyncer](https://github.com/wflixu/FinderSyncer) ![native] - 适用于 macOS Sequoia 15 的 Finder 同步扩展
 
+- [Veil](https://github.com/Yvsleyen00941/Veil) ![native] 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用。
+
 ## 视频与图像
 
 - [IINA](https://github.com/iina/iina)  ![native]  现代 macOS 视频播放器。
