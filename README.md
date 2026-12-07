@@ -15,6 +15,8 @@ Awesome macOS open source Apps
 
 - [SFTerm](https://github.com/wflixu/SFTerm) - A lightweight macOS SSH and SFTP client with dual-pane file transfer
 
+- [Winc](https://github.com/DEEIX-AI/Winc) - A lightweight, fast desktop code editor built with Rust and its own CPUI rendering toolkit, ready in a tenth of a second
+
 
 ## Productivity
 

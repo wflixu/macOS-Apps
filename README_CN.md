@@ -15,6 +15,8 @@
 
 - [SFTerm](https://github.com/wflixu/SFTerm) - 轻量的 macOS SSH 与 SFTP 客户端，支持双栏文件传输
 
+- [Winc](https://github.com/DEEIX-AI/Winc) - 使用 Rust 与自研 CPUI 渲染工具包构建的轻量快速桌面代码编辑器，约 0.1 秒完成冷启动
+
 
 ## 效率工具
 
