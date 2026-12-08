@@ -36,6 +36,8 @@
 
 - [FinderSyncer](https://github.com/wflixu/FinderSyncer) ![native] - 适用于 macOS Sequoia 15 的 Finder 同步扩展
 
+- [Hup](https://github.com/Yvsleyen00941/Hup) - 学习小伙伴：浏览器切到 TikTok 或 Instagram 时爬上窗口提醒你回去学习，继续刷就帮你关掉标签页
+
 ## 视频与图像
 
 - [IINA](https://github.com/iina/iina)  ![native]  现代 macOS 视频播放器。

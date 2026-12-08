@@ -36,6 +36,8 @@ Awesome macOS open source Apps
 
 - [FinderSyncer](https://github.com/wflixu/FinderSyncer) ![native] - Finder Sync Extension enabling for macOS Sequoia 15
 
+- [Hup](https://github.com/Yvsleyen00941/Hup) - Study buddy that climbs onto your browser when TikTok or Instagram is in front, and closes the tab if you keep scrolling
+
 ## Video and Image
 
 - [IINA](https://github.com/iina/iina)  ![native]  The modern video player for macOS.
