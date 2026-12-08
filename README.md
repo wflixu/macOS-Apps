@@ -59,6 +59,7 @@ Awesome macOS open source Apps
 - [Pearcleaner](https://github.com/alienator88/Pearcleaner) A free, source-available and fair-code licensed mac app cleaner
 
 - [Mole](https://github.com/tw93/Mole) - Open-source CLI to deep clean caches, uninstall apps with their leftovers, analyze disk usage and monitor your Mac
+- [DIYPets](https://github.com/smresponsibilities/diypets) ![native] - Cross-platform Rust desktop mascot engine with multi-pet herds, a sprite studio, and a local MCP server for coding agents
 
 
 
