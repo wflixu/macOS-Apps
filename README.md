@@ -58,6 +58,7 @@ Awesome macOS open source Apps
 
 - [Pearcleaner](https://github.com/alienator88/Pearcleaner) A free, source-available and fair-code licensed mac app cleaner
 
+- [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven pointer navigation using target grids and Vim-style movement (experimental macOS support).
 - [Mole](https://github.com/tw93/Mole) - Open-source CLI to deep clean caches, uninstall apps with their leftovers, analyze disk usage and monitor your Mac
 
 
