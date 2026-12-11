@@ -54,7 +54,7 @@ Awesome macOS open source Apps
 
 ## System Utility
 
-- [Breathing Room](https://github.com/bucabay/breathing-room-app) - Open-source macOS storage and maintenance app with reviewable cleanup plans.
+- [Breathing Room](https://github.com/bucabay/breathing-room-app) - Open-source macOS storage and maintenance app with reviewable cleanup plans
 
 - [Dusty](https://github.com/yagcioglutoprak/dusty) ![native] - Menu bar disk cleaner with an allowlist-only deletion engine that shows every path before removing anything
 
