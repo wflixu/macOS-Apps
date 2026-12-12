@@ -13,6 +13,8 @@ Awesome macOS open source Apps
 
 - [Ghostty](https://github.com/ghostty-org/ghostty) ![native] A fast, feature-rich terminal emulator for macOS, built with Zig.
 
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Desktop project workspace that runs installed coding agents such as Claude Code, Codex, and OpenCode as local sessions
+
 - [SFTerm](https://github.com/wflixu/SFTerm) - A lightweight macOS SSH and SFTP client with dual-pane file transfer
 
 - [Winc](https://github.com/DEEIX-AI/Winc) - A lightweight, fast desktop code editor built with Rust and its own CPUI rendering toolkit, ready in a tenth of a second
