@@ -13,6 +13,8 @@
 
 - [Ghostty](https://github.com/ghostty-org/ghostty) ![native] 快速、功能丰富的 macOS 终端模拟器，使用 Zig 构建。
 
+- [Orkas](https://github.com/Orkas-AI/Orkas) - 桌面项目工作区，可在本地会话中运行已安装的 Claude Code、Codex 和 OpenCode 等编码助手
+
 - [SFTerm](https://github.com/wflixu/SFTerm) - 轻量的 macOS SSH 与 SFTP 客户端，支持双栏文件传输
 
 - [Winc](https://github.com/DEEIX-AI/Winc) - 使用 Rust 与自研 CPUI 渲染工具包构建的轻量快速桌面代码编辑器，约 0.1 秒完成冷启动
