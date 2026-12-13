@@ -1,6 +1,6 @@
 #   macOS-Apps
 
-精选 macOS 开源应用
+我精选的 macOS 开源应用——只收录自己用过并认可的 App
 
 [English](README.md)
 

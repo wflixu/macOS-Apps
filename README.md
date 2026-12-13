@@ -1,6 +1,6 @@
 #   macOS-Apps
 
-Awesome macOS open source Apps
+Personally curated macOS open source apps — only the ones I actually use and would recommend.
 
 [中文版](README_CN.md)
 
