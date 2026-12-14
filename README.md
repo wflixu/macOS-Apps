@@ -36,6 +36,8 @@ Personally curated macOS open source apps — only the ones I actually use and w
 
 - [FinderSyncer](https://github.com/wflixu/FinderSyncer) ![native] - Finder Sync Extension enabling for macOS Sequoia 15
 
+- [Auralink](https://github.com/hehehai/Auralink) ![native] - Open-source local-first macOS voice dictation utility powered by on-device speech recognition.
+
 ## Video and Image
 
 - [IINA](https://github.com/iina/iina)  ![native]  The modern video player for macOS.
