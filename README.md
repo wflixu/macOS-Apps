@@ -36,6 +36,8 @@ Personally curated macOS open source apps — only the ones I actually use and w
 
 - [FinderSyncer](https://github.com/wflixu/FinderSyncer) ![native] - Finder Sync Extension enabling for macOS Sequoia 15
 
+- [Veil](https://github.com/Yvsleyen00941/Veil) ![native] Freezes the whole screen over, except the one or two apps you're working in.
+
 ## Video and Image
 
 - [IINA](https://github.com/iina/iina)  ![native]  The modern video player for macOS.
