@@ -19,6 +19,9 @@ Personally curated macOS open source apps — only the ones I actually use and w
 
 
 ## Productivity
+- [Cockpit](https://yorben.me/cockpit/) - Free daily dashboard for Mac and Windows: your calendar, Notion tasks, the mail that needs a reply and what's playing in one window, around a 24-hour day dial.
+- [Tape](https://github.com/Yvsleyen00941/Tape) - Native macOS stock ticker living in the unused corner space beside the Dock.
+- [Rime](https://github.com/Yvsleyen00941/Rime) - Distraction-free PDF reader for studying: everything around the page freezes over into frosted ice, and your highlights and notes are saved as standard PDF annotations.
 
 - [Maccy](https://github.com/p0deje/Maccy) ![native] Clipboard manager for macOS.
 
