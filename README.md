@@ -74,3 +74,6 @@ Personally curated macOS open source apps — only the ones I actually use and w
 
 
 
+
+
+- [Needle](https://github.com/Yvsleyen00941/Needle) - Shows what is playing in the empty corner beside the Dock.
