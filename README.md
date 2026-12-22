@@ -35,6 +35,7 @@ Personally curated macOS open source apps — only the ones I actually use and w
 - [Ice](https://github.com/jordanbaird/Ice) ![native] - Powerful menu bar manager for macOS
 
 - [FinderSyncer](https://github.com/wflixu/FinderSyncer) ![native] - Finder Sync Extension enabling for macOS Sequoia 15
+- [Plainsay](https://github.com/conrader/plainsay) ![native] - Menu bar dictation app for Apple silicon with free on-device WhisperKit and Parakeet transcription.
 
 ## Video and Image
 

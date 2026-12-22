@@ -35,6 +35,7 @@
 - [Ice](https://github.com/jordanbaird/Ice) ![native] - 强大的 macOS 菜单栏管理器
 
 - [FinderSyncer](https://github.com/wflixu/FinderSyncer) ![native] - 适用于 macOS Sequoia 15 的 Finder 同步扩展
+- [Plainsay](https://github.com/conrader/plainsay) ![native] - 适用于 Apple Silicon 的原生菜单栏语音输入工具，免费支持本地 WhisperKit 与 Parakeet 转录。
 
 ## 视频与图像
 
