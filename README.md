@@ -56,6 +56,8 @@ Personally curated macOS open source apps — only the ones I actually use and w
 
 - [Dusty](https://github.com/yagcioglutoprak/dusty) ![native] - Menu bar disk cleaner with an allowlist-only deletion engine that shows every path before removing anything
 
+- [MacOSCleaner](https://github.com/AlexTkDev/MacOSCleaner) ![native] - Source-available (GPLv3 + Commons Clause · Non-Commercial) cleaner and uninstaller for Apple Silicon with review before delete, developer caches and a privacy inspector
+
 - [Pearcleaner](https://github.com/alienator88/Pearcleaner) A free, source-available and fair-code licensed mac app cleaner
 
 - [Mole](https://github.com/tw93/Mole) - Open-source CLI to deep clean caches, uninstall apps with their leftovers, analyze disk usage and monitor your Mac
